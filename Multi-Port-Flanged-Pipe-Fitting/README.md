@@ -25,7 +25,7 @@ A 3D CAD model of a multi-port flanged pipe fitting designed using Autodesk Fusi
 
 ## Preview
 
-![Multi-Port Flanged Pipe Fitting](Images/final-view.png)
+![Multi-Port Flanged Pipe Fitting](image.png)
 
 ## Skills Practiced
 
